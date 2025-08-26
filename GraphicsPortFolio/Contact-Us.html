@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #fff;
+    color: #111;
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    font-weight: bold;
+    border-bottom: 1px solid #ddd;
+    position: sticky;
+    top: 0;
+    background: white;
+    z-index: 100;
+    margin-bottom: 50px;
+}
+
+header h1 {
+    font-size: 28px;
+    color: rgb(65, 65, 65);
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+header h1:hover {
+    color: #f33;
+}
+    
+header nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #111;
+    font-weight: normal;
+    transition: color 0.3s;
+}
+header nav a:hover {
+    color: #f33;
+}
+
+/* CONTACT FORM */
+#contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}
+
+#contactForm {
+  background: #f9f9f9;
+  padding: 32px 90px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  min-width: 320px;
+  max-width: 400px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+#contactForm:hover {
+  box-shadow: 0 4px 12px rgb(225, 170, 170);
+}
+
+#contactForm h2 {
+  text-align: center;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+#contactForm label {
+  margin-bottom: 4px;
+  color: #333;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+#contactForm input,
+#contactForm textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  resize: none;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+  border-color: #f33;
+  outline: none;
+  box-shadow: 0 0 5px rgba(243, 51, 51, 0.5);
+}
+
+#contactForm button {
+  width: 100%;
+  padding: 10px;
+  background: #f33;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+#contactForm button:hover {
+  background: #d22;
+}
+
+.thank-you {
+  text-align: center;
+  padding: 40px;
+}
+.thank-you h2 {
+  color: #4CAF50;
+}
+
+/* FOOTER */
+    .footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      background: #757575;
+      position: relative;
+      height: 150px;
+      margin-top: 50px;
+    }
+
+.footer h4 {
+      color: white;
+      font-size: 15px;
+      text-decoration: none;
+        line-height: 1.9;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.358);
+        font-weight: normal;
+        text-align: left;
+        margin-left: 80px;
+    }
+</style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <h1>PortFolio!</h1>
+    <nav>
+      <a href="portFolio.html">WORK</a>
+      <a href="Contact-Us.html">CONTACT</a>
+    </nav>
+  </header>
+
+<!-- CONTACT FORM -->
+  <div id="contact-container">
+    <form id="contactForm" action="https://formspree.io/f/xyzdyjzq" method="POST">
+      <h2>Contact Us</h2>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+      <label for="contact">Contact Number</label>
+      <input type="tel" id="contact" name="contact" required>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+    <!-- FOOTER -->
+  <footer class="footer">
+    <h4><b>NAME:</b> Devanshu Prajapati<br/>
+    <b>EMAIL:</b> prajapatidevanshu00@gmail.com<br/>
+    <b>PHONE:</b> +91 8347156083<br/>
+    </h4>
+  </footer>
+</body>
+</html>

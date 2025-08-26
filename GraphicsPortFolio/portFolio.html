@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Layout</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: #fff;
+      color: #111;
+    }
+
+    /* NAVBAR */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      font-weight: bold;
+      border-bottom: 1px solid #ddd;
+      position: sticky;
+      top: 0;
+      background: white;
+      z-index: 100;
+    }
+
+    header h1 {
+      font-size: 28px;
+      color: rgb(65, 65, 65);
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    }
+    header h1:hover {
+      color: #f33;
+    }
+    
+    header nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #111;
+      font-weight: normal;
+      transition: color 0.3s;
+    }
+    header nav a:hover {
+      color: #f33;
+    }
+
+    /* HERO IMAGE */
+    .hero {
+      width: 100%;
+      height: 50vh;
+      background: url("img/GD.png") no-repeat center/cover;
+    }
+
+    /* SPACE AFTER HERO */
+    .space {
+      height: 30px;
+    }
+
+    /* SECTION */
+    .section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        min-height: 50vh;
+        border-bottom: 1px solid #eee;
+        margin: 20px;
+    }
+    
+    .section:nth-child(even) {   /* it is select a section  */
+        grid-template-columns: 1fr 1fr;
+        background: #f9f9f9;
+        margin: 40px;
+    }
+
+    .section:nth-child(odd) {
+        grid-template-columns: 1fr 1fr;
+        background: #f9f9f9;
+        margin: 40px;
+    }
+
+    .section:hover {
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        transform: translateY(-5px);
+        transition: transform 0.3s, box-shadow 0.3s;
+        background-color: rgb(110, 109, 109);
+        }
+
+    .text-box {
+        padding: 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        font-size: 15px;
+        line-height: 1.2;
+        text-align: center;
+        align-items: center;
+    }
+
+    .text-box h2 {
+        font-size: 30px;
+        margin-bottom: 20px;
+        color: rgb(85, 84, 84);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-weight: bold;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    }
+
+    .text-box p {
+        font-size: 14px;
+        max-width: 400px;
+        color: #555;
+    }
+
+    a.section-link {
+        text-decoration: none;
+        color: inherit;
+        display: block;
+    }
+
+    a.section-link:hover .text-box h2 {
+        color: #eee;
+    }
+
+    a.section-link:hover .text-box p {
+        color: #eee;
+    }
+
+    /* image section---- */
+    .card {
+      position: relative;
+      background: #f9f9f9;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        border-radius: 12px;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+    }
+
+    /* FOOTER */
+    .footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      background: #757575;
+      position: relative;
+      height: 150px;
+    }
+
+    .footer h4 {
+      color: white;
+      font-size: 15px;
+      text-decoration: none;
+        line-height: 1.9;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.358);
+        font-weight: normal;
+        text-align: left;
+        margin-left: 80px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <h1>PortFolio!</h1>
+    <nav>
+      <a href="portFolio.html">WORK</a>
+      <a href="Contact-Us.html">CONTACT</a>
+    </nav>
+  </header>
+
+  <!-- HERO IMAGE -->
+  <div class="hero"></div>
+
+  <!-- SPACE -->
+  <div class="space"></div>
+
+  <!-- section 1 -->
+  <a href="business-cards.html" class="section-link">
+  <section class="section">
+    <div class="card" id="cards"><img src="img/BC.png"></div>
+    <div class="text-box">
+        <h2>Business Cards!</h2>
+        <p>It is a Business Card Collection. which is created by using CorelDraw and Canva.
+        According to Clients suggestions i will tries to make impressive cards which 
+        client see that and and say it is a perfect! it is a best gift which i think 
+        to achive in my hobby.</p>
+    </div>
+  </section>
+  </a>
+
+  <!-- Section 2 -->
+  <a href="templates.html" class="section-link">
+  <section class="section">
+    <div class="text-box">
+        <h2>Templetes!</h2>
+        <p>In this Section. i was Added Templates that is an Event, celebration, any information or etc.</p>
+    </div>
+    <div class="card" id="template"><img src="img/TP.png"></div>
+  </section>
+  </a>
+
+  <!-- section 3 -->
+  <a href="logos.html" class="section-link">
+  <section class="section">
+    <div class="card" id="Logo"><img src="img/LG.png"></div>
+    <div class="text-box">
+        <h2>Logo and Other Materials!</h2>
+        <p>In this Section, i was store Logos and other Materials which is designed in Canva and CorelDraw.</p>
+    </div>
+  </section>
+  </a> 
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <h4><b>NAME:</b> Devanshu Prajapati<br/>
+    <b>EMAIL:</b> prajapatidevanshu00@gmail.com<br/>
+    <b>PHONE:</b> +91 8347156083<br/>
+    </h4>
+  </footer>
+
+</body>
+</html>
